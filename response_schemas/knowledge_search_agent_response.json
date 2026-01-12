@@ -1,0 +1,48 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "69652e1cee6d749fb303ccb2",
+  "agent_purpose": "research",
+  "description": "Returns comprehensive answers with inline citations, source references with filenames and page numbers, relevant document excerpts, and confidence scores from PDF knowledge base search",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "citations": [
+        "any"
+      ],
+      "error_message": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "",
+      "citations": [],
+      "error_message": "No relevant documents found for this query"
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2026-01-12T10:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-12T17:24:42.079010",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "",
+      "citations": [],
+      "error_message": "No relevant documents found for this query"
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2026-01-12T10:30:00Z"
+    }
+  },
+  "test_passed": true
+}

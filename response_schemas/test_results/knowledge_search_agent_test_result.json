@@ -1,0 +1,22 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "69652e1cee6d749fb303ccb2",
+  "test_message": "What are the key findings about machine learning in the documents?",
+  "expected_purpose": "Searches user's PDF knowledge base to answer queries accurately, retrieves relevant document chunks, synthesizes comprehensive answers with source citations and page references",
+  "timestamp": "2026-01-12T17:24:42.078448",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "answer": "",
+      "citations": [],
+      "error_message": "No relevant documents found for this query"
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2026-01-12T10:30:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"answer\": \"\",\n    \"citations\": [],\n    \"error_message\": \"No relevant documents found for this query\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2026-01-12T10:30:00Z\"\n  }\n}"
+}
